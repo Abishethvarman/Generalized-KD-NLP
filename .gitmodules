@@ -1,0 +1,9 @@
+[submodule "KD-Text-Classification"]
+	path = KD-Text-Classification
+	url = https://github.com/Abishethvarman/KD-Text-Classification
+[submodule "KD-Sentiment-Analysis"]
+	path = KD-Sentiment-Analysis
+	url = https://github.com/Abishethvarman/KD-Sentiment-Analysis
+[submodule "KD-Text-Summarization"]
+	path = KD-Text-Summarization
+	url = https://github.com/Abishethvarman/KD-Text-Summarization
